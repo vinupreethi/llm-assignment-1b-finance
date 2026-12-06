@@ -1,0 +1,4 @@
+prompt,mode,seconds,tokens_per_second,output
+What is budgeting and why is it useful?,not supported on MPS/CPU,,,Run this benchmark on CUDA; Apple MPS does not support the requested CUDA/Transformers speculative path.
+Explain asset allocation and diversification.,not supported on MPS/CPU,,,Run this benchmark on CUDA; Apple MPS does not support the requested CUDA/Transformers speculative path.
+How can an investor identify investment fraud?,not supported on MPS/CPU,,,Run this benchmark on CUDA; Apple MPS does not support the requested CUDA/Transformers speculative path.

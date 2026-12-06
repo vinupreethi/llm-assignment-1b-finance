@@ -1,0 +1,26 @@
+[Page 1]
+Bonds and Fixed-Income Basics
+An introduction to bond cash flows, yields, interest-rate risk, credit risk, and bond funds.
+1. What is a bond?
+A bond is a debt security. The issuer borrows money and generally promises interest payments and repayment of
+principal at maturity, subject to the issuer's ability to pay.
+2. Price and interest rates
+Existing bond prices generally move in the opposite direction from market interest rates. When rates rise, older bonds
+with lower coupons may become less attractive and their market prices may fall.
+3. Credit risk
+Credit risk is the possibility that an issuer will fail to make promised payments. Higher yields may reflect higher perceived
+credit risk; yield alone does not establish that a bond is a good investment.
+4. Duration and maturity
+Maturity is the date principal is due. Duration is a measure related to a bond's sensitivity to interest-rate changes.
+Longer-duration bonds are generally more sensitive to rate movements.
+5. Individual bonds versus bond funds
+An individual bond has stated terms and a maturity date, but may still default or be sold at a loss before maturity. A bond
+fund owns a portfolio and typically has no single date when an investor is guaranteed to receive the original purchase
+amount.
+References and further reading
+U.S. Securities and Exchange Commission, Investor.gov: Investment Products and Investor Bulletins:
+https://www.investor.gov/introduction-investing/investing-basics/investment-products
+U.S. Securities and Exchange Commission, Saving and Investing:
+https://www.investor.gov/sites/investorgov/files/2019-02/Saving-and-Investing.pdf
+Prepared as an educational study handout. Not individualized financial, investment, or tax advice. Verify current rules and product terms in
+your jurisdiction.

@@ -1,0 +1,24 @@
+[Page 1]
+Saving and Investing Fundamentals
+Core concepts for understanding saving products, investment products, returns, time horizon, and risk.
+1. Saving versus investing
+Savings products generally emphasize access and capital stability. Investments such as shares and bonds can offer
+higher potential returns but can also lose value; invested principal is not automatically protected.
+2. Understand compounding
+Compounding means earning returns on both the original amount and earlier returns. The result depends on the rate,
+time, fees, taxes, and whether returns are reinvested.
+3. Match the product to the goal
+Money needed soon usually should not depend on a volatile investment recovering at the right moment. Longer horizons
+may allow an investor to tolerate more market fluctuation, depending on their ability and willingness to bear loss.
+4. Compare costs and terms
+Review fees, exit restrictions, interest-rate terms, liquidity, tax treatment, and who provides or guarantees the product.
+Small recurring costs can reduce long-run returns.
+5. Avoid promises of guaranteed high returns
+Every investment should be understood before money is committed. Be cautious of pressure, secrecy, unclear
+documentation, and claims that an investment cannot lose.
+References and further reading
+U.S. Securities and Exchange Commission, Saving and Investing: A Roadmap to Your Financial Security:
+https://www.investor.gov/sites/investorgov/files/2019-02/Saving-and-Investing.pdf
+Investor.gov, Introduction to Investing: https://www.investor.gov/introduction-investing
+Prepared as an educational study handout. Not individualized financial, investment, or tax advice. Verify current rules and product terms in
+your jurisdiction.

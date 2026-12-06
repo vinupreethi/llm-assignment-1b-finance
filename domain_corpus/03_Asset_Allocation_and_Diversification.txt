@@ -1,0 +1,24 @@
+[Page 1]
+Asset Allocation and Diversification
+A guide to spreading investment risk across asset classes and holdings.
+1. Asset allocation
+Asset allocation is the division of a portfolio among asset classes such as equities, bonds, and cash. A suitable mix
+depends on the investor's goals, time horizon, and risk tolerance.
+2. Diversification
+Diversification spreads exposure across different investments so that the result does not depend entirely on one
+company, issuer, sector, or asset class. It can reduce concentration risk but cannot eliminate market risk.
+3. Diversify within asset classes
+Owning several securities that behave similarly may still leave a portfolio concentrated. Consider differences in issuers,
+sectors, geography, maturity, and investment style.
+4. Rebalancing
+Market movements can cause the portfolio to drift away from its intended mix. Rebalancing restores the target allocation,
+using a schedule or pre-set thresholds while considering transaction costs and tax consequences.
+5. Review as circumstances change
+A portfolio should be reviewed when goals, time horizon, financial circumstances, or ability to tolerate losses
+changes—not simply because one asset class has recently performed well.
+References and further reading
+U.S. Securities and Exchange Commission, Beginners' Guide to Asset Allocation, Diversification, and Rebalancing:
+https://www.investor.gov/sites/investorgov/files/Beginners-Guide-to-Asset-Allocation.pdf
+Investor.gov, Asset Allocation and Diversification: https://www.investor.gov/introduction-investing/getting-started/asset-allocation
+Prepared as an educational study handout. Not individualized financial, investment, or tax advice. Verify current rules and product terms in
+your jurisdiction.
