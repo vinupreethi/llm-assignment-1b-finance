@@ -5,3 +5,6 @@ __pycache__/
 *.pyc
 .cache/
 wandb/
+assignment.txt
+finance_adapter_b/
+qlora_adapter_output/
