@@ -1,0 +1,4 @@
+Configuration,Peak VRAM (GB),Throughput (tok/s),Cost / 1M tokens (₹)
+bfloat16 (Part A baseline),MPS/CPU: measured locally; CUDA VRAM unavailable,32.17,30.2261
+4-bit NF4 quantized,Not supported on MPS/CPU,,
+4-bit + Speculative Decoding,Not supported on MPS/CPU,,
